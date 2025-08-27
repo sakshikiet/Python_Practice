@@ -1,0 +1,11 @@
+def elements(list):
+    
+    for i in list:
+        print(i)
+
+    
+
+list1 =[1,2,3,4,5,6]
+elements(list1)
+
+
